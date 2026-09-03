@@ -1,0 +1,81 @@
+# ---------------------------------------------------------------------------
+# Unity .gitattributes -- VirtualAugmentedReality
+# Keeps scene/prefab merges sane and stops Git from mangling binary assets.
+# Git LFS is intentionally NOT enabled: the repo stays clonable on a machine
+# that has plain Git only.
+# ---------------------------------------------------------------------------
+
+# Default: let Git decide, but normalise line endings for text.
+*                      text=auto eol=lf
+
+# --- Unity YAML (scenes, prefabs, assets) ---------------------------------
+# UnityYAMLMerge gives a usable 3-way merge on these instead of a line soup.
+*.unity                merge=unityyamlmerge eol=lf
+*.prefab               merge=unityyamlmerge eol=lf
+*.asset                merge=unityyamlmerge eol=lf
+*.mat                  merge=unityyamlmerge eol=lf
+*.anim                 merge=unityyamlmerge eol=lf
+*.controller           merge=unityyamlmerge eol=lf
+*.overrideController   merge=unityyamlmerge eol=lf
+*.physicMaterial       merge=unityyamlmerge eol=lf
+*.physicsMaterial2D    merge=unityyamlmerge eol=lf
+*.playable             merge=unityyamlmerge eol=lf
+*.mask                 merge=unityyamlmerge eol=lf
+*.brush                merge=unityyamlmerge eol=lf
+*.flare                merge=unityyamlmerge eol=lf
+*.fontsettings         merge=unityyamlmerge eol=lf
+*.guiskin              merge=unityyamlmerge eol=lf
+*.giparams             merge=unityyamlmerge eol=lf
+*.renderTexture        merge=unityyamlmerge eol=lf
+*.terrainlayer         merge=unityyamlmerge eol=lf
+*.mixer                merge=unityyamlmerge eol=lf
+*.shadervariants       merge=unityyamlmerge eol=lf
+*.preset               merge=unityyamlmerge eol=lf
+*.signal               merge=unityyamlmerge eol=lf
+*.meta                 merge=unityyamlmerge eol=lf
+
+# --- Source ----------------------------------------------------------------
+*.cs                   text diff=csharp eol=lf
+*.shader               text eol=lf
+*.hlsl                 text eol=lf
+*.cginc                text eol=lf
+*.compute              text eol=lf
+*.json                 text eol=lf
+*.md                   text eol=lf
+*.txt                  text eol=lf
+*.uxml                 text eol=lf
+*.uss                  text eol=lf
+*.asmdef               text eol=lf
+*.inputactions         text eol=lf
+
+# --- Binary (never diff, never eol-convert) --------------------------------
+*.png                  binary
+*.jpg                  binary
+*.jpeg                 binary
+*.tga                  binary
+*.tif                  binary
+*.tiff                 binary
+*.psd                  binary
+*.exr                  binary
+*.hdr                  binary
+*.gif                  binary
+*.bmp                  binary
+*.fbx                  binary
+*.obj                  binary
+*.blend                binary
+*.dae                  binary
+*.3ds                  binary
+*.glb                  binary
+*.gltf                 binary
+*.wav                  binary
+*.mp3                  binary
+*.ogg                  binary
+*.aif                  binary
+*.mp4                  binary
+*.mov                  binary
+*.ttf                  binary
+*.otf                  binary
+*.dll                  binary
+*.so                   binary
+*.pdb                  binary
+*.unitypackage         binary

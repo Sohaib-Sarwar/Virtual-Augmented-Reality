@@ -1,0 +1,70 @@
+# ---------------------------------------------------------------------------
+# Unity 6 project .gitignore  --  Sohaib_Lab03 (CS-365 VAR labs)
+# Generated assets under Assets/** ARE tracked: they are rebuildable from the
+# Editor builder scripts, but keeping them versioned makes the labs gradeable
+# straight from a clone.
+# ---------------------------------------------------------------------------
+
+# Unity-generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset meta files for folders that are themselves ignored
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D generated crash reports
+sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Gradle
+.gradle/
+ExportedObj/
+
+# Unity Version Control (Plastic SCM) workspace metadata
+/.plastic/
+/ignore.conf
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Crash / profiler artifacts
+/[Cc]rashlytics/
+*.raw
+
+
+# Unity Version Control temp
+/.plastic/
