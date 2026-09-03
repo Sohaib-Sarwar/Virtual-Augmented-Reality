@@ -6,6 +6,18 @@
 
 <p>Coursework for CS-365 Virtual and Augmented Reality at NUST SEECS: XR rigs, locomotion, interaction, gaze, image and face tracking, spatial audio and haptics in Unity, and hard-surface modelling in Blender. Every lab ships with its source, a report and, where it has one, a demo video.</p>
 
+<p>
+  <img src="https://img.shields.io/badge/Unity-6000.3.24f1%20LTS-000000?logo=unity&logoColor=white" alt="Unity 6000.3.24f1 LTS" />
+  <img src="https://img.shields.io/badge/URP-17.3-1f2937?logo=unity&logoColor=white" alt="URP 17.3" />
+  <img src="https://img.shields.io/badge/XR%20Interaction%20Toolkit-3.3.2-0f766e" alt="XR Interaction Toolkit 3.3.2" />
+  <img src="https://img.shields.io/badge/OpenXR-1.16.1-5c2d91" alt="OpenXR 1.16.1" />
+  <img src="https://img.shields.io/badge/AR%20Foundation-6.7.1%20%2B%20ARCore-1a73e8?logo=android&logoColor=white" alt="AR Foundation 6.7.1 + ARCore" />
+  <img src="https://img.shields.io/badge/Blender-4.5%20LTS-F5792A?logo=blender&logoColor=white" alt="Blender 4.5 LTS" />
+  <img src="https://img.shields.io/badge/C#-scripts-512BD4?logo=dotnet&logoColor=white" alt="C# scripts" />
+  <img src="https://img.shields.io/badge/Platforms-Windows%20%7C%20Android-555555" alt="Platforms Windows | Android" />
+  <img src="https://img.shields.io/badge/License-MIT-2ea44f" alt="License MIT" />
+</p>
+
 </div>
 
 ---
