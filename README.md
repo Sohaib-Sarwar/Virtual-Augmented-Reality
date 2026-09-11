@@ -37,3 +37,4 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 
 | # | Lab | What was built | Source | Report | Video |
 |:-:|---|---|---|:-:|:-:|
+| 01 | **Unity installation and editor interface** | Installed Unity 6.3 LTS through Unity Hub, activated a student licence and documented each editor window (Scene, Game, Hierarchy, Project, Inspector, Console). | — | [PDF](Reports/lab01-unity-setup-and-interface.pdf) | — |
