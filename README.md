@@ -31,6 +31,17 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 
 ## Demo clips
 
+<table>
+  <tr>
+    <td width="50%" align="center"><b>Lab 02 · Game objects and terrain</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/media/lab02.gif" alt="Lab 02: Game objects and terrain" /></td>
+  </tr>
+</table>
+
+<sub>Each preview links to the full MP4 in <a href="Videos"><code>Videos/</code></a>. Labs 01, 08 and 13 have no video: their results are screenshots, renders and a written plan.</sub>
+
 ---
 
 ## Labs
@@ -38,3 +49,4 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 | # | Lab | What was built | Source | Report | Video |
 |:-:|---|---|---|:-:|:-:|
 | 01 | **Unity installation and editor interface** | Installed Unity 6.3 LTS through Unity Hub, activated a student licence and documented each editor window (Scene, Game, Hierarchy, Project, Inspector, Console). | — | [PDF](Reports/lab01-unity-setup-and-interface.pdf) | — |
+| 02 | **Game objects and terrain** | A multi-layer character assembled from primitives in a parent-child hierarchy, and a sculpted terrain with painted layers, vegetation and a skybox. | — | [PDF](Reports/lab02-game-objects-and-terrain.pdf) | [MP4](Videos/lab02-game-objects-and-terrain.mp4) |
