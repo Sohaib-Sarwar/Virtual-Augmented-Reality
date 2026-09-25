@@ -34,9 +34,11 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 <table>
   <tr>
     <td width="50%" align="center"><b>Lab 02 · Game objects and terrain</b></td>
+    <td width="50%" align="center"><b>Lab 03 · Physics, collisions and scripting</b></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/media/lab02.gif" alt="Lab 02: Game objects and terrain" /></td>
+    <td align="center"><img src="docs/media/lab03.gif" alt="Lab 03: Physics, collisions and scripting" /></td>
   </tr>
 </table>
 
@@ -50,3 +52,4 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 |:-:|---|---|---|:-:|:-:|
 | 01 | **Unity installation and editor interface** | Installed Unity 6.3 LTS through Unity Hub, activated a student licence and documented each editor window (Scene, Game, Hierarchy, Project, Inspector, Console). | — | [PDF](Reports/lab01-unity-setup-and-interface.pdf) | — |
 | 02 | **Game objects and terrain** | A multi-layer character assembled from primitives in a parent-child hierarchy, and a sculpted terrain with painted layers, vegetation and a skybox. | — | [PDF](Reports/lab02-game-objects-and-terrain.pdf) | [MP4](Videos/lab02-game-objects-and-terrain.mp4) |
+| 03 | **Physics, collisions and scripting** | Rigidbodies and colliders, physics materials on a friction ramp (ice slides, wood holds), lit arena zones and C# scripts that change transforms, colours, colliders and Rigidbody settings at runtime. | [`Assets/Lab03`](Unity/Assets/Lab03) | [PDF](Reports/lab03-physics-and-collisions.pdf) | [MP4](Videos/lab03-physics-and-collisions.mp4) |
