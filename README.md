@@ -53,3 +53,15 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 | 01 | **Unity installation and editor interface** | Installed Unity 6.3 LTS through Unity Hub, activated a student licence and documented each editor window (Scene, Game, Hierarchy, Project, Inspector, Console). | — | [PDF](Reports/lab01-unity-setup-and-interface.pdf) | — |
 | 02 | **Game objects and terrain** | A multi-layer character assembled from primitives in a parent-child hierarchy, and a sculpted terrain with painted layers, vegetation and a skybox. | — | [PDF](Reports/lab02-game-objects-and-terrain.pdf) | [MP4](Videos/lab02-game-objects-and-terrain.mp4) |
 | 03 | **Physics, collisions and scripting** | Rigidbodies and colliders, physics materials on a friction ramp (ice slides, wood holds), lit arena zones and C# scripts that change transforms, colours, colliders and Rigidbody settings at runtime. | [`Assets/Lab03`](Unity/Assets/Lab03) | [PDF](Reports/lab03-physics-and-collisions.pdf) | [MP4](Videos/lab03-physics-and-collisions.mp4) |
+
+---
+
+## Run it locally
+
+1. Install **Unity Hub** and **Unity 6000.3.24f1**. Add *Android Build Support* if you want to build the AR app.
+2. Clone the repository:
+   ```bash
+   git clone https://github.com/Sohaib-Sarwar/Virtual-Augmented-Reality.git
+   ```
+3. In Unity Hub choose **Add › Add project from disk** and select the `Unity/` folder. The first open rebuilds the `Library/` cache, which takes a few minutes.
+4. Open a lab scene from `Assets/LabNN/Scenes` and press **Play**. Without a headset the **XR Interaction Simulator** drives the rig: hold **G** to grip and press **T** for the trigger.
