@@ -48,6 +48,12 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
     <td align="center"><img src="docs/media/lab04.gif" alt="Lab 04: VR walkthrough" /></td>
     <td align="center"><img src="docs/media/lab05.gif" alt="Lab 05: VR locomotion" /></td>
   </tr>
+  <tr>
+    <td width="50%" align="center"><b>Lab 06 · VR user interface</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/media/lab06.gif" alt="Lab 06: VR user interface" /></td>
+  </tr>
 </table>
 
 <sub>Each preview links to the full MP4 in <a href="Videos"><code>Videos/</code></a>. Labs 01, 08 and 13 have no video: their results are screenshots, renders and a written plan.</sub>
@@ -63,6 +69,7 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 | 03 | **Physics, collisions and scripting** | Rigidbodies and colliders, physics materials on a friction ramp (ice slides, wood holds), lit arena zones and C# scripts that change transforms, colours, colliders and Rigidbody settings at runtime. | [`Assets/Lab03`](Unity/Assets/Lab03) | [PDF](Reports/lab03-physics-and-collisions.pdf) | [MP4](Videos/lab03-physics-and-collisions.mp4) |
 | 04 | **VR walkthrough** | The terrain and the physics zone combined under a self-built XR Origin rig, tested with the XR Interaction Simulator and validated for Android. | [`Assets/Lab04`](Unity/Assets/Lab04) | [PDF](Reports/lab04-vr-walkthrough.pdf) | [MP4](Videos/lab04-vr-walkthrough.mp4) |
 | 05 | **VR locomotion** | Continuous move at 2.5 m/s, 45° snap turn and 60°/s continuous turn, gravity and jumping, teleportation areas and anchors. | [`Assets/Lab05`](Unity/Assets/Lab05) | [PDF](Reports/lab05-vr-locomotion.pdf) | [MP4](Videos/lab05-vr-locomotion.mp4) |
+| 06 | **VR user interface** | World-space canvases with buttons, sliders, toggles and dropdowns wired to locomotion settings, a reusable XR Origin prefab and scene switching. | [`Assets/Lab06`](Unity/Assets/Lab06) | [PDF](Reports/lab06-vr-user-interface.pdf) | [MP4](Videos/lab06-vr-user-interface.mp4) |
 
 ---
 
