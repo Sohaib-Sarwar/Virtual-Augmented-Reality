@@ -50,9 +50,11 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
   </tr>
   <tr>
     <td width="50%" align="center"><b>Lab 06 · VR user interface</b></td>
+    <td width="50%" align="center"><b>Lab 07 · 3D modelling in Blender</b></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/media/lab06.gif" alt="Lab 06: VR user interface" /></td>
+    <td align="center"><img src="docs/media/lab07.gif" alt="Lab 07: 3D modelling in Blender" /></td>
   </tr>
 </table>
 
@@ -70,6 +72,20 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 | 04 | **VR walkthrough** | The terrain and the physics zone combined under a self-built XR Origin rig, tested with the XR Interaction Simulator and validated for Android. | [`Assets/Lab04`](Unity/Assets/Lab04) | [PDF](Reports/lab04-vr-walkthrough.pdf) | [MP4](Videos/lab04-vr-walkthrough.mp4) |
 | 05 | **VR locomotion** | Continuous move at 2.5 m/s, 45° snap turn and 60°/s continuous turn, gravity and jumping, teleportation areas and anchors. | [`Assets/Lab05`](Unity/Assets/Lab05) | [PDF](Reports/lab05-vr-locomotion.pdf) | [MP4](Videos/lab05-vr-locomotion.mp4) |
 | 06 | **VR user interface** | World-space canvases with buttons, sliders, toggles and dropdowns wired to locomotion settings, a reusable XR Origin prefab and scene switching. | [`Assets/Lab06`](Unity/Assets/Lab06) | [PDF](Reports/lab06-vr-user-interface.pdf) | [MP4](Videos/lab06-vr-user-interface.mp4) |
+| 07 | **3D modelling in Blender** | A cottage and a fruit basket built from primitive meshes, two original colour themes, a turntable render and FBX export. | [`Blender/lab07`](Blender/lab07) | [PDF](Reports/lab07-blender-3d-modelling.pdf) | [MP4](Videos/lab07-blender-turntable.mp4) |
+
+---
+
+## Blender work
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="Blender/lab07/cottage-render.jpg" alt="Cottage, “Twilight Teal & Amber” theme" /><br/><sub><b>Lab 07</b> · Cottage, “Twilight Teal & Amber” theme</sub></td>
+    <td width="50%" align="center"><img src="Blender/lab07/fruit-basket-render.jpg" alt="Fruit basket, “Sunset Orchard” theme" /><br/><sub><b>Lab 07</b> · Fruit basket, “Sunset Orchard” theme</sub></td>
+  </tr>
+</table>
+
+Modelled in Blender 4.5 LTS from primitive meshes, finished with materials and lighting, rendered and exported as FBX. The reports record each modelling step.
 
 ---
 
