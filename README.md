@@ -89,6 +89,29 @@ Modelled in Blender 4.5 LTS from primitive meshes, finished with materials and l
 
 ---
 
+## Repository layout
+
+```text
+Virtual-Augmented-Reality/
+├── Unity/                     Unity 6.3 project "VirtualAugmentedReality" (Labs 03–14)
+│   ├── Assets/
+│   │   ├── Lab03 … Lab14/     one folder per lab: Scenes, Scripts, Materials, Audio …
+│   │   ├── Lab09Tools/        editor builders and demo pilots for Labs 09–14
+│   │   ├── Lab10Tools/
+│   │   ├── AR Markers/        reference image library for Lab 12
+│   │   ├── Samples/           XR Interaction Toolkit 3.3.2 samples
+│   │   └── Settings/          URP pipeline assets for PC and mobile
+│   ├── Packages/              package manifest and lock file
+│   └── ProjectSettings/
+├── Blender/                   final renders, Labs 07–08
+├── Reports/                   PDF report for every lab
+├── Videos/                    demo videos (MP4)
+├── Notes/                     lab exam and viva revision guide
+└── docs/media/                README banner and previews
+```
+
+---
+
 ## Run it locally
 
 1. Install **Unity Hub** and **Unity 6000.3.24f1**. Add *Android Build Support* if you want to build the AR app.
