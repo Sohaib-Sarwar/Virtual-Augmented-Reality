@@ -89,6 +89,21 @@ Modelled in Blender 4.5 LTS from primitive meshes, finished with materials and l
 
 ---
 
+## Tech stack
+
+| Layer | Choices |
+|---|---|
+| Engine | Unity 6.3 LTS (6000.3.24f1), Universal Render Pipeline 17.3 |
+| XR | XR Interaction Toolkit 3.3.2, OpenXR 1.16.1, XR Plug-in Management 4.7, XR Interaction Simulator |
+| AR | AR Foundation 6.7.1, Google ARCore XR Plugin 6.7.1 |
+| Input and UI | Input System 1.20, uGUI 2.0, TextMesh Pro |
+| Scripting | C# MonoBehaviours, UnityEvents, Editor scripts that build and check each lab scene |
+| Media | Unity Recorder 5.1, FFmpeg |
+| 3D modelling | Blender 4.5 LTS: modelling, materials, lighting, rendering, FBX export |
+| Targets | Windows (PC VR and the XR Interaction Simulator), Android (ARCore phone) |
+
+---
+
 ## Repository layout
 
 ```text
