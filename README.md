@@ -56,6 +56,12 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
     <td align="center"><img src="docs/media/lab06.gif" alt="Lab 06: VR user interface" /></td>
     <td align="center"><img src="docs/media/lab07.gif" alt="Lab 07: 3D modelling in Blender" /></td>
   </tr>
+  <tr>
+    <td width="50%" align="center"><b>Lab 09 · XR interaction</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/media/lab09.gif" alt="Lab 09: XR interaction" /></td>
+  </tr>
 </table>
 
 <sub>Each preview links to the full MP4 in <a href="Videos"><code>Videos/</code></a>. Labs 01, 08 and 13 have no video: their results are screenshots, renders and a written plan.</sub>
@@ -74,6 +80,7 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 | 06 | **VR user interface** | World-space canvases with buttons, sliders, toggles and dropdowns wired to locomotion settings, a reusable XR Origin prefab and scene switching. | [`Assets/Lab06`](Unity/Assets/Lab06) | [PDF](Reports/lab06-vr-user-interface.pdf) | [MP4](Videos/lab06-vr-user-interface.mp4) |
 | 07 | **3D modelling in Blender** | A cottage and a fruit basket built from primitive meshes, two original colour themes, a turntable render and FBX export. | [`Blender/lab07`](Blender/lab07) | [PDF](Reports/lab07-blender-3d-modelling.pdf) | [MP4](Videos/lab07-blender-turntable.mp4) |
 | 08 | **Hard-surface modelling in Blender** | "Neon Ronin", a robot helmet with emissive trims, and "Arctic Petrel", an aircraft, each with materials, lighting and a final render. | [`Blender/lab08`](Blender/lab08) | [PDF](Reports/lab08-blender-hard-surface-modelling.pdf) | — |
+| 09 | **XR interaction** | Grab interactables driven by Select and Activate events (a torch and an orb light), two-handed scaling, a socket lock that accepts a key, and a poke button. | [`Assets/Lab09`](Unity/Assets/Lab09) | [PDF](Reports/lab09-xr-interaction.pdf) | [MP4](Videos/lab09-xr-interaction.mp4) |
 
 ---
 
