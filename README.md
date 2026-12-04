@@ -65,9 +65,11 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
     <td align="center"><img src="docs/media/lab10.gif" alt="Lab 10: VR ball game: physics and scoring" /></td>
   </tr>
   <tr>
+    <td width="50%" align="center"><b>Lab 11 · Gaze interaction</b></td>
     <td width="50%" align="center"><b>Lab 12 · Mobile AR: image tracking and face filter</b></td>
   </tr>
   <tr>
+    <td align="center"><img src="docs/media/lab11.gif" alt="Lab 11: Gaze interaction" /></td>
     <td align="center"><img src="docs/media/lab12.gif" alt="Lab 12: Mobile AR: image tracking and face filter" height="300" /></td>
   </tr>
 </table>
@@ -90,6 +92,7 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 | 08 | **Hard-surface modelling in Blender** | "Neon Ronin", a robot helmet with emissive trims, and "Arctic Petrel", an aircraft, each with materials, lighting and a final render. | [`Blender/lab08`](Blender/lab08) | [PDF](Reports/lab08-blender-hard-surface-modelling.pdf) | — |
 | 09 | **XR interaction** | Grab interactables driven by Select and Activate events (a torch and an orb light), two-handed scaling, a socket lock that accepts a key, and a poke button. | [`Assets/Lab09`](Unity/Assets/Lab09) | [PDF](Reports/lab09-xr-interaction.pdf) | [MP4](Videos/lab09-xr-interaction.mp4) |
 | 10 | **VR ball game: physics and scoring** | A throw-at-target game: the first collision after release decides hit or miss, three misses end the round, and a score board records the player name and best score. | [`Assets/Lab10`](Unity/Assets/Lab10) | [PDF](Reports/lab10-vr-ball-game.pdf) | [MP4](Videos/lab10-vr-ball-game.mp4) |
+| 11 | **Gaze interaction** | An XR Gaze Interactor with the Gaze Input Manager (head-gaze fallback), a gallery of six objects at increasing distances and a head-locked read-out of the gazed object and its distance. | [`Assets/Lab11`](Unity/Assets/Lab11) | [PDF](Reports/lab11-gaze-interaction.pdf) | [MP4](Videos/lab11-gaze-interaction.mp4) |
 | 12 | **Mobile AR: image tracking and face filter** | Image tracking that places the Apollo 11 Lunar Module on a printed NASA photograph, and a front-camera face filter with a hat and glasses, running on a Galaxy S24 Ultra with ARCore. | [`Assets/Lab12`](Unity/Assets/Lab12) | [PDF](Reports/lab12-mobile-ar.pdf) | [MP4](Videos/lab12-mobile-ar.mp4) |
 
 ---
