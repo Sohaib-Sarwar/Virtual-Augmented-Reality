@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Lab12/Scenes/Lab12_MarkerAR.unity
+    guid: 5d84e90be7b01314da4883d0bd95f41a
+  - enabled: 1
+    path: Assets/Lab12/Scenes/AR Scene.unity
+    guid: 402c21e84f4bd25498e5100a7720401a
+  - enabled: 0
+    path: Assets/Lab06/Scenes/Lab6_UIScene.unity
+    guid: f98faed86dce0d744b355f9cf8e107bf
+  - enabled: 0
+    path: Assets/Lab06/Scenes/Lab6_SecondScene.unity
+    guid: 4056a6ca86d098249949159cf33f29b4
+  - enabled: 0
+    path: Assets/Lab05/Scenes/Lab5_LocomotionScene.unity
+    guid: 5022d01d4d7e2a14598a5399798f1ecb
+  - enabled: 0
+    path: Assets/Lab04/Scenes/Lab4_VRScene.unity
+    guid: 3172bffd59fbfe9448579bdfbde48d3a
+  - enabled: 0
+    path: Assets/Lab03/Scenes/Lab03_Arena.unity
+    guid: 0d22bdab8db3d6c45a695ecd1474618e
+  - enabled: 0
+    path: Assets/Lab09/Scenes/Lab9_InteractionScene.unity
+    guid: 3c3b01dcd2fc0d6409b22f33ab935e92
+  - enabled: 0
+    path: Assets/Lab10/Scenes/Lab10_VRGame.unity
+    guid: fa1d05542abaf4149b690bfe13edcbed
+  - enabled: 0
+    path: Assets/Lab11/Scenes/Lab11_GazeScene.unity
+    guid: 94ffb724aed87f447a672fb18e3b3dad
+  - enabled: 0
+    path: Assets/Lab14/Scenes/Lab14_FeedbackScene.unity
+    guid: e63555038e960214388080efbb73503f
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 3fa0bf6b1b0b1504aa79cbfe627d88d0, type: 2}
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: e86d77ab13013a8439bf9312d7004ee0, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 82976285017eb2a4897ee7318833ff3b, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 481273845a894a947beea5bd53970a64, type: 2}
+  m_UseUCBPForAssetBundles: 0
