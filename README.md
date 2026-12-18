@@ -72,6 +72,12 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
     <td align="center"><img src="docs/media/lab11.gif" alt="Lab 11: Gaze interaction" /></td>
     <td align="center"><img src="docs/media/lab12.gif" alt="Lab 12: Mobile AR: image tracking and face filter" height="300" /></td>
   </tr>
+  <tr>
+    <td width="50%" align="center"><b>Lab 14 · Spatial audio and haptic feedback</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/media/lab14.gif" alt="Lab 14: Spatial audio and haptic feedback" /></td>
+  </tr>
 </table>
 
 <sub>Each preview links to the full MP4 in <a href="Videos"><code>Videos/</code></a>. Labs 01, 08 and 13 have no video: their results are screenshots, renders and a written plan.</sub>
@@ -95,6 +101,7 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 | 11 | **Gaze interaction** | An XR Gaze Interactor with the Gaze Input Manager (head-gaze fallback), a gallery of six objects at increasing distances and a head-locked read-out of the gazed object and its distance. | [`Assets/Lab11`](Unity/Assets/Lab11) | [PDF](Reports/lab11-gaze-interaction.pdf) | [MP4](Videos/lab11-gaze-interaction.mp4) |
 | 12 | **Mobile AR: image tracking and face filter** | Image tracking that places the Apollo 11 Lunar Module on a printed NASA photograph, and a front-camera face filter with a hat and glasses, running on a Galaxy S24 Ultra with ARCore. | [`Assets/Lab12`](Unity/Assets/Lab12) | [PDF](Reports/lab12-mobile-ar.pdf) | [MP4](Videos/lab12-mobile-ar.mp4) |
 | 13 | **Open-ended lab: parcel sorting bay** | Design for a VR sorting task: colour-coded parcels, trigger-zone bins, a wrong bin returns the parcel to the table, teleport anchors between the stations. | — | [PDF](Reports/lab13-oel-parcel-sorting-bay-plan.pdf) | — |
+| 14 | **Spatial audio and haptic feedback** | 3D versus 2D audio with measured distance and direction attenuation, haptic impulses on grab, release, hit and poke, and a hit sound scaled by impact strength. | [`Assets/Lab14`](Unity/Assets/Lab14) | [PDF](Reports/lab14-spatial-audio-and-haptics.pdf) | [MP4](Videos/lab14-spatial-audio-and-haptics.mp4) |
 
 ---
 
