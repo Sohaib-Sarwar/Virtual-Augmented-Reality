@@ -169,3 +169,5 @@ Virtual-Augmented-Reality/
    ```
 3. In Unity Hub choose **Add › Add project from disk** and select the `Unity/` folder. The first open rebuilds the `Library/` cache, which takes a few minutes.
 4. Open a lab scene from `Assets/LabNN/Scenes` and press **Play**. Without a headset the **XR Interaction Simulator** drives the rig: hold **G** to grip and press **T** for the trigger.
+
+**Lab 12 (AR):** switch the build profile to Android, enable ARCore under XR Plug-in Management, build `Lab12_MarkerAR` and `AR Scene`, and print `Assets/AR Markers/MarkerIcon.jpg` 20 cm wide as the tracking target.
