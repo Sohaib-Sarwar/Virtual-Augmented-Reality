@@ -171,3 +171,15 @@ Virtual-Augmented-Reality/
 4. Open a lab scene from `Assets/LabNN/Scenes` and press **Play**. Without a headset the **XR Interaction Simulator** drives the rig: hold **G** to grip and press **T** for the trigger.
 
 **Lab 12 (AR):** switch the build profile to Android, enable ARCore under XR Plug-in Management, build `Lab12_MarkerAR` and `AR Scene`, and print `Assets/AR Markers/MarkerIcon.jpg` 20 cm wide as the tracking target.
+
+---
+
+## Author
+
+**Muhammad Sohaib Sarwar** · BESE-14A, School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST) · CS-365 Virtual and Augmented Reality, Fall 2026.
+
+Lab manuals and lecture material belong to the course instructors and are not included.
+
+## License
+
+Source code is released under the [MIT License](LICENSE). Reports, videos and renders © 2026 Muhammad Sohaib Sarwar. Unity samples and TextMesh Pro are covered by the Unity Companion License. The Lab 12 marker is NASA photograph AS11-40-5903 (public domain). Unity and Blender names and logos are trademarks of Unity Technologies and the Blender Foundation.
