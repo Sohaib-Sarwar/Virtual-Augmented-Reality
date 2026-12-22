@@ -103,6 +103,17 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 | 13 | **Open-ended lab: parcel sorting bay** | Design for a VR sorting task: colour-coded parcels, trigger-zone bins, a wrong bin returns the parcel to the table, teleport anchors between the stations. | — | [PDF](Reports/lab13-oel-parcel-sorting-bay-plan.pdf) | — |
 | 14 | **Spatial audio and haptic feedback** | 3D versus 2D audio with measured distance and direction attenuation, haptic impulses on grab, release, hit and poke, and a hit sound scaled by impact strength. | [`Assets/Lab14`](Unity/Assets/Lab14) | [PDF](Reports/lab14-spatial-audio-and-haptics.pdf) | [MP4](Videos/lab14-spatial-audio-and-haptics.mp4) |
 
+### Measured: spatial audio and haptics (Lab 14)
+
+Levels read from `AudioListener.GetOutputData` (RMS) while the listener moved and turned in Play mode.
+
+| Audio source | Near | Far | Head turned 90° (left / right ear) |
+|---|:-:|:-:|:-:|
+| 2D, Spatial Blend 0 | −19.4 dB | −19.1 dB | equal in both ears |
+| 3D, Spatial Blend 1 | −19.4 dB | −37.3 dB | −16.7 dB / −43.3 dB |
+
+The hit sound follows impact strength through `AudioSource.PlayClipAtPoint(hitSound, hitPoint, hitAmplitude)`: amplitude 0.2 peaks at −32.5 dBFS and amplitude 1.0 at −18.5 dBFS. Every haptic impulse is mirrored by a short audio cue so it can be checked without a headset.
+
 ---
 
 ## Blender work
