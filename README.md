@@ -103,6 +103,13 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 | 13 | **Open-ended lab: parcel sorting bay** | Design for a VR sorting task: colour-coded parcels, trigger-zone bins, a wrong bin returns the parcel to the table, teleport anchors between the stations. | — | [PDF](Reports/lab13-oel-parcel-sorting-bay-plan.pdf) | — |
 | 14 | **Spatial audio and haptic feedback** | 3D versus 2D audio with measured distance and direction attenuation, haptic impulses on grab, release, hit and poke, and a hit sound scaled by impact strength. | [`Assets/Lab14`](Unity/Assets/Lab14) | [PDF](Reports/lab14-spatial-audio-and-haptics.pdf) | [MP4](Videos/lab14-spatial-audio-and-haptics.mp4) |
 
+<details>
+<summary>Lab 01 screenshot: Unity 6.3 LTS editor</summary>
+
+<img src="docs/media/lab01.jpg" alt="Unity 6.3 LTS editor with Hierarchy, Scene, Project and Console" width="800" />
+
+</details>
+
 ### Measured: spatial audio and haptics (Lab 14)
 
 Levels read from `AudioListener.GetOutputData` (RMS) while the listener moved and turned in Play mode.
