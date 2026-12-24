@@ -27,6 +27,27 @@
 One Unity project holds every Unity lab, each in its own folder with its own scene, so the whole course opens from a single place. The Blender labs are kept as their final renders, and every lab has its PDF report under [`Reports/`](Reports).
 
 
+```mermaid
+flowchart LR
+  subgraph F["Unity foundations"]
+    L01["01 · Editor setup"] --> L02["02 · Objects & terrain"] --> L03["03 · Physics & scripting"]
+  end
+  subgraph VR["Virtual reality"]
+    L04["04 · VR walkthrough"] --> L05["05 · Locomotion"] --> L06["06 · VR UI"] --> L09["09 · XR interaction"]
+    L09 --> L10["10 · VR ball game"] --> L14["14 · Spatial audio & haptics"]
+    L09 --> L11["11 · Gaze"]
+    L09 --> L13["13 · Sorting bay (OEL)"]
+  end
+  subgraph AR["Augmented reality"]
+    L12["12 · Image tracking & face filter"]
+  end
+  subgraph B["3D modelling · Blender"]
+    L07["07 · Cottage & basket"] --> L08["08 · Helmet & aircraft"]
+  end
+  L03 --> L04
+  L04 --> L12
+```
+
 ---
 
 ## Demo clips
