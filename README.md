@@ -26,6 +26,12 @@
 
 One Unity project holds every Unity lab, each in its own folder with its own scene, so the whole course opens from a single place. The Blender labs are kept as their final renders, and every lab has its PDF report under [`Reports/`](Reports).
 
+| Area | Labs |
+|---|---|
+| Unity foundations | 01 editor setup · 02 objects and terrain · 03 physics and scripting |
+| Virtual reality | 04 walkthrough · 05 locomotion · 06 VR UI · 09 interaction · 10 ball game · 11 gaze · 13 sorting bay · 14 spatial audio and haptics |
+| Augmented reality | 12 image tracking and face filter (Android, ARCore) |
+| 3D modelling | 07 cottage and fruit basket · 08 robot helmet and aircraft (Blender) |
 
 ```mermaid
 flowchart LR
