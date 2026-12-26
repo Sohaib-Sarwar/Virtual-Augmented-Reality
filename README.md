@@ -20,6 +20,15 @@
 
 </div>
 
+<table>
+  <tr>
+    <td align="center"><b>14 labs</b><br/><sub>scenes, scripts and a report for each</sub></td>
+    <td align="center"><b>11 demo videos</b><br/><sub>recorded in Play mode and on a phone</sub></td>
+    <td align="center"><b>VR and AR</b><br/><sub>XR Interaction Toolkit rig, gaze, haptics; ARCore image and face tracking</sub></td>
+    <td align="center"><b>Unity and Blender</b><br/><sub>interaction in Unity, modelling and rendering in Blender</sub></td>
+  </tr>
+</table>
+
 ---
 
 ## Overview
