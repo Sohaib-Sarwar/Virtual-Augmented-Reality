@@ -83,46 +83,46 @@ flowchart LR
     <td width="50%" align="center"><b>Lab 03 · Physics, collisions and scripting</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/media/lab02.gif" alt="Lab 02: Game objects and terrain" /></td>
-    <td align="center"><img src="docs/media/lab03.gif" alt="Lab 03: Physics, collisions and scripting" /></td>
+    <td align="center"><a href="Videos/lab02-game-objects-and-terrain.mp4"><img src="docs/media/lab02.gif" alt="Lab 02: Game objects and terrain" /></a></td>
+    <td align="center"><a href="Videos/lab03-physics-and-collisions.mp4"><img src="docs/media/lab03.gif" alt="Lab 03: Physics, collisions and scripting" /></a></td>
   </tr>
   <tr>
     <td width="50%" align="center"><b>Lab 04 · VR walkthrough</b></td>
     <td width="50%" align="center"><b>Lab 05 · VR locomotion</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/media/lab04.gif" alt="Lab 04: VR walkthrough" /></td>
-    <td align="center"><img src="docs/media/lab05.gif" alt="Lab 05: VR locomotion" /></td>
+    <td align="center"><a href="Videos/lab04-vr-walkthrough.mp4"><img src="docs/media/lab04.gif" alt="Lab 04: VR walkthrough" /></a></td>
+    <td align="center"><a href="Videos/lab05-vr-locomotion.mp4"><img src="docs/media/lab05.gif" alt="Lab 05: VR locomotion" /></a></td>
   </tr>
   <tr>
     <td width="50%" align="center"><b>Lab 06 · VR user interface</b></td>
     <td width="50%" align="center"><b>Lab 07 · 3D modelling in Blender</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/media/lab06.gif" alt="Lab 06: VR user interface" /></td>
-    <td align="center"><img src="docs/media/lab07.gif" alt="Lab 07: 3D modelling in Blender" /></td>
+    <td align="center"><a href="Videos/lab06-vr-user-interface.mp4"><img src="docs/media/lab06.gif" alt="Lab 06: VR user interface" /></a></td>
+    <td align="center"><a href="Videos/lab07-blender-turntable.mp4"><img src="docs/media/lab07.gif" alt="Lab 07: 3D modelling in Blender" /></a></td>
   </tr>
   <tr>
     <td width="50%" align="center"><b>Lab 09 · XR interaction</b></td>
     <td width="50%" align="center"><b>Lab 10 · VR ball game: physics and scoring</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/media/lab09.gif" alt="Lab 09: XR interaction" /></td>
-    <td align="center"><img src="docs/media/lab10.gif" alt="Lab 10: VR ball game: physics and scoring" /></td>
+    <td align="center"><a href="Videos/lab09-xr-interaction.mp4"><img src="docs/media/lab09.gif" alt="Lab 09: XR interaction" /></a></td>
+    <td align="center"><a href="Videos/lab10-vr-ball-game.mp4"><img src="docs/media/lab10.gif" alt="Lab 10: VR ball game: physics and scoring" /></a></td>
   </tr>
   <tr>
     <td width="50%" align="center"><b>Lab 11 · Gaze interaction</b></td>
     <td width="50%" align="center"><b>Lab 12 · Mobile AR: image tracking and face filter</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/media/lab11.gif" alt="Lab 11: Gaze interaction" /></td>
-    <td align="center"><img src="docs/media/lab12.gif" alt="Lab 12: Mobile AR: image tracking and face filter" height="300" /></td>
+    <td align="center"><a href="Videos/lab11-gaze-interaction.mp4"><img src="docs/media/lab11.gif" alt="Lab 11: Gaze interaction" /></a></td>
+    <td align="center"><a href="Videos/lab12-mobile-ar.mp4"><img src="docs/media/lab12.gif" alt="Lab 12: Mobile AR: image tracking and face filter" height="300" /></a></td>
   </tr>
   <tr>
     <td width="50%" align="center"><b>Lab 14 · Spatial audio and haptic feedback</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/media/lab14.gif" alt="Lab 14: Spatial audio and haptic feedback" /></td>
+    <td align="center"><a href="Videos/lab14-spatial-audio-and-haptics.mp4"><img src="docs/media/lab14.gif" alt="Lab 14: Spatial audio and haptic feedback" /></a></td>
   </tr>
 </table>
 
