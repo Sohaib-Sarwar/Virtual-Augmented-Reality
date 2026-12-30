@@ -8,6 +8,7 @@
 
 <p>
   <a href="#overview"><strong>Overview</strong></a> ·
+  <a href="#semester-project-vr-aircraft-flight-simulator"><strong>Semester project</strong></a> ·
   <a href="#demo-clips"><strong>Demo</strong></a> ·
   <a href="#labs"><strong>Labs</strong></a> ·
   <a href="#blender-work"><strong>Blender</strong></a> ·
@@ -23,6 +24,7 @@
   <img src="https://img.shields.io/badge/OpenXR-1.16.1-5c2d91" alt="OpenXR 1.16.1" />
   <img src="https://img.shields.io/badge/AR%20Foundation-6.7.1%20%2B%20ARCore-1a73e8?logo=android&logoColor=white" alt="AR Foundation 6.7.1 + ARCore" />
   <img src="https://img.shields.io/badge/Blender-4.5%20LTS-F5792A?logo=blender&logoColor=white" alt="Blender 4.5 LTS" />
+  <img src="https://img.shields.io/badge/Meta%20Quest-3-0467DF?logo=meta&logoColor=white" alt="Meta Quest 3" />
   <img src="https://img.shields.io/badge/C#-scripts-512BD4?logo=dotnet&logoColor=white" alt="C# scripts" />
   <img src="https://img.shields.io/badge/Platforms-Windows%20%7C%20Android-555555" alt="Platforms Windows | Android" />
   <img src="https://img.shields.io/badge/License-MIT-2ea44f" alt="License MIT" />
@@ -36,6 +38,7 @@
     <td align="center"><b>11 demo videos</b><br/><sub>recorded in Play mode and on a phone</sub></td>
     <td align="center"><b>VR and AR</b><br/><sub>XR Interaction Toolkit rig, gaze, haptics; ARCore image and face tracking</sub></td>
     <td align="center"><b>Unity and Blender</b><br/><sub>interaction in Unity, modelling and rendering in Blender</sub></td>
+    <td align="center"><b>Flight simulator</b><br/><sub>team VR project for the Meta Quest 3</sub></td>
   </tr>
 </table>
 
@@ -51,6 +54,7 @@ One Unity project holds every Unity lab, each in its own folder with its own sce
 | Virtual reality | 04 walkthrough · 05 locomotion · 06 VR UI · 09 interaction · 10 ball game · 11 gaze · 13 sorting bay · 14 spatial audio and haptics |
 | Augmented reality | 12 image tracking and face filter (Android, ARCore) |
 | 3D modelling | 07 cottage and fruit basket · 08 robot helmet and aircraft (Blender) |
+| Semester project | VR Aircraft Flight Simulator for the Meta Quest 3 (team of four) |
 
 ```mermaid
 flowchart LR
@@ -69,9 +73,51 @@ flowchart LR
   subgraph B["3D modelling · Blender"]
     L07["07 · Cottage & basket"] --> L08["08 · Helmet & aircraft"]
   end
+  subgraph P["Semester project"]
+    PRJ["VR Aircraft Flight Simulator · Meta Quest 3"]
+  end
+  L09 --> PRJ
+  L14 --> PRJ
   L03 --> L04
   L04 --> L12
 ```
+
+---
+
+## Semester project: VR Aircraft Flight Simulator
+
+<div align="center"><img src="docs/media/project.gif" alt="Flying the F-22A over snow-capped terrain from the cockpit" width="720" /></div>
+
+A VR flight trainer for the **Meta Quest 3**, built by a team of four in Unity 6 with the XR Interaction Toolkit and the Meta XR Audio SDK. The user walks around a fighter jet, climbs into the cockpit, starts the engines with real switches, takes off, flies a mission or a practice emergency, and lands.
+
+| Feature | Description |
+|---|---|
+| Two jets | An F/A-18-inspired jet and the F-22A, each with its own cockpit and flight model |
+| Guided walkthrough | 14 steps from the walk-around to the first roll, one instruction at a time |
+| Cockpit start-up | Battery, APU, guarded engine switches, brake and nose-wheel steering |
+| World | An airport with a 3.2 km runway inside 100 × 100 km of procedural terrain |
+| Missions | Canyon strike, air superiority and free flight, with a wingman, enemy jets and a debrief |
+| Failure training | Engine, hydraulic, electrical and control failures at three severity levels |
+
+**My part: cockpit interaction.** Stick and throttle grabbed with each hand, switches and buttons pressed with a finger, engine switches behind lift-up safety covers, cockpit displays, button hints and haptic feedback.
+
+| Measure | Target | Result |
+|---|---|---|
+| Frame rate on Meta Quest 3 | 72 FPS, never below 60 | 75–90 FPS with up to 7 aircraft |
+| Draw calls beside the F-22A | 200 or fewer | 148, down from 488 (70% fewer) |
+| Triangles in view | 750,000 or fewer | about 109,000 at most |
+| Automated editor tests | all pass | 309 of 311 passed |
+
+| Team member | Module |
+|---|---|
+| Mustafa Hamad | Flight systems: flight model, both jets, damage and failures, weapons, enemy jets, missions |
+| **Muhammad Sohaib Sarwar** | **Cockpit interaction: grab and press controls, switches and safety covers, displays, hints, vibration** |
+| Muhammad Sohaib Akhtar | Environments and performance: airport, terrain, clouds, lighting, draw-call reduction |
+| Syed Muneeb Ur Rehman Bukhari | Audio and integration: spatial audio, walkthrough, menus, scene loading, testing |
+
+**Source code:** [sbukhari23/VR-Aircraft-Flight-Simulator](https://github.com/sbukhari23/VR-Aircraft-Flight-Simulator) · **Report:** [PDF](Reports/semester-project-vr-aircraft-flight-simulator.pdf)
+
+<sub>My commits in the source repository appear under Mustafa Hamad's name, because I worked on his computer when my laptop ran out of memory.</sub>
 
 ---
 
@@ -216,7 +262,7 @@ Virtual-Augmented-Reality/
 │   ├── Packages/              package manifest and lock file
 │   └── ProjectSettings/
 ├── Blender/                   final renders, Labs 07–08
-├── Reports/                   PDF report for every lab
+├── Reports/                   PDF report for every lab and the semester project
 ├── Videos/                    demo videos (MP4)
 ├── Notes/                     lab exam and viva revision guide
 └── docs/media/                README banner and previews
