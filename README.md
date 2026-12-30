@@ -30,6 +30,10 @@
   <img src="https://img.shields.io/badge/License-MIT-2ea44f" alt="License MIT" />
 </p>
 
+<a href="#demo-clips"><img src="docs/media/banner.jpg" alt="Scenes from the labs: VR rigs, XR interaction, AR, gaze and Blender renders" width="900" /></a>
+
+<sub>Muhammad Sohaib Sarwar · BESE-14A · School of Electrical Engineering and Computer Science, NUST · Fall 2026</sub>
+
 </div>
 
 <table>
