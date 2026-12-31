@@ -1,5 +1,11 @@
 <div align="center">
 
+<p>
+  <a href="https://unity.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/unity/ffffff" /><img src="https://cdn.simpleicons.org/unity/000000" height="72" alt="Unity" /></picture></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.blender.org"><img src="https://cdn.simpleicons.org/blender/F5792A" height="72" alt="Blender" /></a>
+</p>
+
 <h1>Virtual & Augmented Reality</h1>
 
 <h3>Immersive VR, mobile AR and 3D modelling with Unity 6.3 LTS and Blender 4.5 LTS</h3>
